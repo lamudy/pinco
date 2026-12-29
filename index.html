@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PinCo — your passwords, safe and with you</title>
+<meta name="description" content="PinCo is a password vault for Windows and Android. Everything is encrypted on your device and syncs through your own Google Drive.">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="./"><img src="logo.png" alt="">PinCo</a>
+    <span class="grow"></span>
+    <div class="lang" role="group" aria-label="Language"><button type="button" data-pick="en" aria-pressed="true">EN</button><button type="button" data-pick="th" aria-pressed="false">ไทย</button></div>
+  </header>
+
+  <main>
+    <section data-l="en">
+      <h1>Your passwords, safe and with you</h1>
+      <p class="lead">PinCo is a password vault for Windows and Android. It keeps your logins, payment cards, bank accounts, IDs and notes in one place, locked with a master password only you know.</p>
+      <div class="cards">
+        <div class="card"><b>Encrypted on your device</b><p>Your vault is locked before it leaves your PC or phone. Nobody else can read it: not Google, not us.</p></div>
+        <div class="card"><b>Syncs through your own Google Drive</b><p>Your devices share the vault through a PinCo folder in your Drive. There is no PinCo server.</p></div>
+        <div class="card"><b>Only its own files</b><p>PinCo can see only the files it made itself in your Drive, never your other files.</p></div>
+        <div class="card"><b>A recovery code</b><p>If you forget your master password, the recovery code you keep still opens your vault.</p></div>
+      </div>
+      <h2>How PinCo uses Google Drive</h2>
+      <p>When you connect Google Drive, PinCo asks Google for one permission: to create files and to work with the files it created. It makes a folder called "PinCo" and stores each device's encrypted vault there, so your PC and phone stay in step. You can disconnect at any time in PinCo's Settings, or in your Google Account.</p>
+      <p>Read the <a href="privacy.html">privacy policy</a> for the details.</p>
+      <p class="muted">PinCo is in early testing and is not in Google Play or the Microsoft Store yet.</p>
+    </section>
+
+    <section data-l="th" hidden>
+      <h1>รหัสผ่านของคุณ ปลอดภัยและอยู่กับคุณเสมอ</h1>
+      <p class="lead">PinCo คือตู้นิรภัยเก็บรหัสผ่านสำหรับ Windows และ Android เก็บข้อมูลเข้าสู่ระบบ บัตรชำระเงิน บัญชีธนาคาร บัตรประจำตัว และโน้ต ไว้ในที่เดียว ล็อกด้วยรหัสผ่านหลักที่มีแค่คุณรู้</p>
+      <div class="cards">
+        <div class="card"><b>เข้ารหัสบนอุปกรณ์ของคุณ</b><p>ตู้นิรภัยถูกล็อกก่อนออกจากคอมพิวเตอร์หรือโทรศัพท์ ไม่มีใครอ่านได้ ทั้ง Google และเรา</p></div>
+        <div class="card"><b>ซิงค์ผ่าน Google Drive ของคุณเอง</b><p>อุปกรณ์ของคุณแชร์ตู้นิรภัยกันผ่านโฟลเดอร์ PinCo ใน Drive ของคุณ PinCo ไม่มีเซิร์ฟเวอร์</p></div>
+        <div class="card"><b>เฉพาะไฟล์ของตัวเอง</b><p>PinCo เห็นเฉพาะไฟล์ที่ตัวเองสร้างใน Drive ไม่เห็นไฟล์อื่นของคุณ</p></div>
+        <div class="card"><b>รหัสกู้คืน</b><p>ถ้าลืมรหัสผ่านหลัก รหัสกู้คืนที่คุณเก็บไว้ยังเปิดตู้นิรภัยได้</p></div>
+      </div>
+      <h2>PinCo ใช้ Google Drive อย่างไร</h2>
+      <p>เมื่อเชื่อมต่อ Google Drive PinCo ขอสิทธิ์จาก Google เพียงอย่างเดียว คือสร้างไฟล์และใช้งานไฟล์ที่ตัวเองสร้าง PinCo สร้างโฟลเดอร์ชื่อ "PinCo" และเก็บตู้นิรภัยที่เข้ารหัสแล้วของแต่ละอุปกรณ์ไว้ในนั้น เพื่อให้คอมพิวเตอร์และโทรศัพท์ตรงกันเสมอ คุณยกเลิกการเชื่อมต่อได้ทุกเมื่อในการตั้งค่าของ PinCo หรือในบัญชี Google ของคุณ</p>
+      <p>อ่านรายละเอียดใน<a href="privacy.html">นโยบายความเป็นส่วนตัว</a></p>
+      <p class="muted">PinCo อยู่ในช่วงทดสอบ ยังไม่มีใน Google Play หรือ Microsoft Store</p>
+    </section>
+  </main>
+
+  <footer>
+    <a href="privacy.html"><span data-l="en">Privacy policy</span><span data-l="th" hidden>นโยบายความเป็นส่วนตัว</span></a>
+    <span>© 2026 PinCo</span>
+  </footer>
+</div>
+<script src="lang.js"></script>
+</body>
+</html>
